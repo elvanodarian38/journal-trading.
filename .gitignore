@@ -4,4 +4,3 @@ android/app/build/
 android/.gradle/
 *.keystore
 *.jks
-!debug.keystore
