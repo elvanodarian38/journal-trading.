@@ -1,0 +1,14 @@
+{
+  "name": "journal-trading",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Journal trading untuk mencatat setup, history, dan modul ebook",
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capgo/capacitor-social-login": "^8.7.13"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2"
+  }
+}
